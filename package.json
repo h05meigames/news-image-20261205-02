@@ -1,0 +1,1 @@
+{"description":"The World in One Day - Saturday 5 December 2026. A program that draws one newspaper front page (1024x1024 PNG) summing up the day's world news.","name":"news-image-20261205-02","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
